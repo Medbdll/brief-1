@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="img/logo.png">
+    <title>CampusConnect - École de Développement Informatique</title>   
+</head>
+<body>
+    <!-- ==================== NAVIGATION ==================== -->
+²    <nav>
+        <div class="container">
+            <a href="index.html"><img class="logo" src="img/logo.png" alt=""></span></a>
+            <div class="burger-menu" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul id="navMenu">
+                <li><a href="index.html" onclick="closeMenu()">Accueil</a></li>
+                <li><a href="formations.html" onclick="closeMenu()">Formations</a></li>
+                <li><a href="evenements.html" onclick="closeMenu()">Evénement</a></li>
+                <li><a href="contact.html" onclick="closeMenu()">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- ==================== FORMATIONS ==================== -->
+    <section id="formations">
+        <div class="section-header">
+            <span class="tag">Nos Programmes</span>
+            <h2>Formations d'Excellence</h2>
+            <p>Des parcours intensifs et pratiques pour vous propulser dans l'industrie tech</p>
+        </div>
+        <div class="formations-grid">
+            <div class="formation-card">
+                <div class="image">
+                    <img src="https://i.pinimg.com/1200x/75/6a/a3/756aa3c54d6e62e9ea445745763992b2.jpg" alt="Lorem">
+                </div>
+                <div class="content">
+                    <span class="badge">12 à 24 mois</span>
+                    <h3>🔐 Cybersécurité et Réseaux Informatiques</h3>
+                    <p>Formez-vous à la protection des systèmes et des données. Ce cours aborde la sécurité réseau, la cryptographie, la détection des intrusions et les tests de pénétration. Vous apprendrez à identifier les vulnérabilités et à renforcer la sécurité des infrastructures informatiques.</p>
+                    <a href="#" class="learn-more">En savoir plus →</a>
+                </div>
+            </div>
+            <div class="formation-card">
+                <div class="image">
+                    <img src="https://i.pinimg.com/1200x/e6/11/ff/e611ff3da0789527fc511d9af663802d.jpg" alt="Ipsum">
+                </div>
+                <div class="content">
+                    <span class="badge">12 à 18 mois</span>
+                    <h3>☁️ Informatique en Nuage (Cloud Computing)</h3>
+                    <p>Apprenez à gérer et déployer des services sur les plateformes AWS, Azure ou Google Cloud. Ce cours vous prépare à concevoir des solutions informatiques évolutives, sécurisées et accessibles à distance, un savoir-faire très recherché dans les entreprises modernes.</p>
+                    <a href="#" class="learn-more">En savoir plus →</a>
+                </div>
+            </div>
+            <div class="formation-card">
+                <div class="image">
+                    <img src="https://i.pinimg.com/736x/bd/f7/65/bdf765d2136699fcfcffc1c01ef3cf2c.jpg" alt="Dolor">
+                </div>
+                <div class="content">
+                    <span class="badge">12 mois</span>
+                    <h3>🧠 Programmation et Algorithmique</h3>
+                    <p>Découvrez les bases de la logique informatique et apprenez à concevoir des programmes efficaces. Ce cours vous initie à différents langages de programmation comme C, Java, Python et vous enseigne les principes fondamentaux des algorithmes et des structures de données.</p>
+                    <a href="#" class="learn-more">En savoir plus →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ==================== FOOTER ==================== -->
+    <footer>
+        <p>&copy;2025 CampusConnect - École de Développement Informatique</p>
+        <p>Tous droits réservés | Mentions légales | Politique de confidentialité</p>
+    </footer>
+    <script src="script.js"></script>
+
+</body>
+</html>
