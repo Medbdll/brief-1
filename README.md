@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Projet CampusConnect
 
 ## Contexte du projet
@@ -59,3 +60,6 @@ Vous pouvez ajouter des fonctionnalités ou pages supplémentaires, par exemple 
 - Des couleurs et des images modernes adaptées à un site éducatif.
 
 ---
+=======
+# breif-1
+>>>>>>> 11d07bc0929fb0183bbeb5df74e1adadd1ba5eda
