@@ -1,15 +1,17 @@
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css">
     <link rel="icon" type="image/png" href="img/logo.png">
-    <title>CampusConnect - École de Développement Informatique</title>   
+    <title>CampusConnect - École de Développement Informatique</title>
 </head>
+
 <body>
     <!-- ==================== NAVIGATION ==================== -->
-²    <nav>
+    ² <nav>
         <div class="container">
             <a href="index.html"><img class="logo" src="img/logo.png" alt="logo"></a>
             <div class="burger-menu" onclick="toggleMenu()">
@@ -19,6 +21,7 @@
             </div>
             <ul id="navMenu">
                 <li><a href="index.html" onclick="closeMenu()">Accueil</a></li>
+                <li><a href="gallerie.html" onclick="closeMenu()">Gallerie</a></li>
                 <li><a href="formations.html" onclick="closeMenu()">Formations</a></li>
                 <li><a href="evenements.html" onclick="closeMenu()">Evénement</a></li>
                 <li><a href="contact.html" onclick="closeMenu()">Contact</a></li>
@@ -26,7 +29,7 @@
         </div>
     </nav>
 
-     <!-- ==================== ÉVÉNEMENTS ==================== -->
+    <!-- ==================== ÉVÉNEMENTS ==================== -->
     <section id="evenements">
         <div class="section-header">
             <span class="tag">À venir</span>
@@ -41,7 +44,14 @@
                 <div class="event-dot"></div>
                 <div class="event-content">
                     <h3>🎭 Design & Code Jam</h3>
-                    <p>48 heures pour combiner art et technologie ! Graphistes, développeurs et créatifs s’unissent pour imaginer des expériences interactives uniques. Encadrement par des mentors du design et de l’UX/UI.</p>
+                    <p>48 heures pour combiner art et technologie ! Graphistes, développeurs et créatifs s’unissent pour
+                        imaginer des expériences interactives uniques. Encadrement par des mentors du design et de
+                        l’UX/UI.</p>
+                    <button class="btn_ev" id="btn_eve"> <svg class="icon" xmlns="http://www.w3.org/2000/svg"
+                            fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round"
+                                d="M4.5 12h15m0 0l-6.75-6.75M19.5 12l-6.75 6.75"></path>
+                        </svg>inscription</button>
                 </div>
             </div>
             <div class="event-item">
@@ -51,9 +61,40 @@
                 <div class="event-dot"></div>
                 <div class="event-content">
                     <h3>⚙️ AI for Good Hackathon</h3>
-                    <p>Un marathon d’innovation dédié à l’intelligence artificielle au service de la société. Créez des solutions éthiques et utiles dans les domaines de la santé, de l’éducation ou de l’environnement.</p>
+                    <p>Un marathon d’innovation dédié à l’intelligence artificielle au service de la société. Créez des
+                        solutions éthiques et utiles dans les domaines de la santé, de l’éducation ou de
+                        l’environnement.</p>
+                    <button class="btn_ev" id="btn_eve"> <svg class="icon" xmlns="http://www.w3.org/2000/svg"
+                            fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round"
+                                d="M4.5 12h15m0 0l-6.75-6.75M19.5 12l-6.75 6.75"></path>
+                        </svg>inscription</button>
                 </div>
             </div>
+        </div>
+    </section>
+    <section class="form" id="form">
+        <div class="container_form">
+            <button id="close">&times;</button>
+            <img class="img_form" src="img/img_form.jpg" alt="form_img">
+            <p class="p_img"><span class="span_img">Ne regarde pas</span> l’événement passer,fais-en partie.</p>
+
+            <form class="div_form" action="">
+                <h1>S’inscrire maintenant</h1>
+                <input type="text" placeholder="Nom">
+                <input type="text" placeholder="Prenom">
+                <input type="text" placeholder="Email">
+                <input type="text" placeholder="Number">
+                <div class="div_check">
+                    <input type="checkbox">
+                    <p>accept terms and conditions </p>
+                </div>
+                <button class="btn_r">Rejoindre <svg class="icon" xmlns="http://www.w3.org/2000/svg" fill="none"
+                        viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round"
+                            d="M4.5 12h15m0 0l-6.75-6.75M19.5 12l-6.75 6.75"></path>
+                    </svg></button>
+            </form>
         </div>
     </section>
     <!-- ==================== FOOTER ==================== -->
@@ -64,4 +105,5 @@
     <script src="script.js"></script>
 
 </body>
+
 </html>

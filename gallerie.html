@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallerie</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="img/logo.png">
+</head>
+<body>
+    <nav>
+        <div class="container">
+            <a href="index.html"><img class="logo" src="img/logo.png" alt="logo"></a>
+            <div class="burger-menu" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul id="navMenu">
+                <li><a href="index.html" onclick="closeMenu()">Accueil</a></li>
+                <li><a href="gallerie.html" onclick="closeMenu()">Gallerie</a></li>
+                <li><a href="formations.html" onclick="closeMenu()">Formations</a></li>
+                <li><a href="evenements.html" onclick="closeMenu()">Evénement</a></li>
+                <li><a href="contact.html" onclick="closeMenu()">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+    <section class="s_g">
+    <h1 class="h1_g">Galerie d’images</h1>
+    <p class="p_g">La galerie est un espace où les émotions prennent forme et couleur chaque image raconte une histoire, capture une sensation, fige un
+instant qui ne reviendra jamais.ici, la lumière devient langage, les ombres deviennent poésie, et chaque regard trouve son écho.Prenez 
+le temps de découvrir, de ressentir et de laisser parler les images.</p>
+<div class="div_g">
+    <img src="img/img_1.jpg" alt="" class="img_1">
+    <img src="img/img_2.jpg" alt="" class="img_2">
+    <img src="img/img_3.jpg" alt="" class="img_3">
+    <img src="img/img_4.jpg" alt="" class="img_4">
+    <img src="img/img_5.jpg" alt="" class="img_5">
+</div>
+</section>
+    <!-- ==================== FOOTER ==================== -->
+    <footer style="position: relative;top: 900px;">
+        <p>&copy;2025 CampusConnect - École de Développement Informatique</p>
+        <p>Tous droits réservés | Mentions légales | Politique de confidentialité</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -21,8 +21,9 @@
             background: var(--white);
             overflow-x: hidden;
         }
+
         /* ==================== NAVIGATION MODERNE ==================== */
-   
+
         nav {
             position: fixed;
             top: 0;
@@ -41,6 +42,7 @@
             justify-content: space-between;
             align-items: center;
         }
+
         nav .logo {
             width: 130px;
         }
@@ -108,7 +110,7 @@
         }
 
         /* ==================== HERO SECTION ULTRA-MODERNE ==================== */
-   
+
         #accueil {
             min-height: 100vh;
             display: flex;
@@ -587,7 +589,7 @@
         }
 
         /* ==================== FOOTER MINIMALISTE ==================== */
-       
+
         footer {
             background: var(--dark);
             color: rgba(255, 255, 255, 0.6);
@@ -670,7 +672,9 @@
                 font-size: 2rem;
             }
 
-            #formations, #evenements, #contact {
+            #formations,
+            #evenements,
+            #contact {
                 padding: 4rem 1.5rem;
             }
 
@@ -697,4 +701,265 @@
             .event-dot {
                 display: none;
             }
+        }
+
+        /* =====================Gallerie================ */
+        .s_g {
+            position: relative;
+            top: 100px;
+        }
+
+        .h1_g {
+            display: flex;
+            justify-content: center;
+            color: #212121;
+            padding: 20px;
+            font-size: 30px;
+        }
+
+        .p_g {
+            display: flex;
+            padding: 0px 84px 58px;
+            color: #8F8F8F;
+        }
+
+        .img_1 {
+            position: absolute;
+            width: 405px;
+            height: 253px;
+            border-radius: 50px 0px 0px 0px;
+            left: 341px;
+            transition: 0.2s ease-in-out;
+        }
+
+        .img_1:hover {
+            padding: 5px;
+            cursor: pointer;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.1);
+
+        }
+
+        .img_2:hover {
+            padding: 5px;
+            cursor: pointer;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.1);
+
+        }
+
+        .img_3:hover {
+            padding: 5px;
+            cursor: pointer;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.1);
+
+        }
+
+        .img_4:hover {
+            padding: 5px;
+            cursor: pointer;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.1);
+
+        }
+
+        .img_5:hover {
+            padding: 5px;
+            cursor: pointer;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.1);
+
+        }
+
+        .img_2 {
+            position: absolute;
+            width: 337px;
+            height: 421px;
+            border-radius: 0px 50px 0px 0px;
+            left: 765px;
+            transition: 0.2s ease-in-out;
+        }
+
+        .img_3 {
+            position: absolute;
+            width: 502px;
+            height: 194px;
+            border-radius: 0px 0px 50px 0px;
+            left: 600px;
+            top: 643px;
+            transition: 0.2s ease-in-out;
+        }
+
+        .img_4 {
+            position: absolute;
+            width: 242px;
+            height: 364px;
+            border-radius: 0px 0px 0px 50px;
+            left: 341px;
+            top: 473px;
+            transition: 0.2s ease-in-out;
+        }
+
+        .img_5 {
+            position: absolute;
+            width: 146px;
+            height: 146px;
+            left: 600px;
+            top: 479px;
+            transition: 0.2s ease-in-out;
+        }
+
+        /* ===================formulaire events============ */
+        .btn_ev {
+            display: flex;
+            align-items: center;
+            cursor: pointer;
+            margin-left: 300px;
+            border-radius: 10px;
+            width: max-content;
+            padding: 10px;
+            transition: all 0.6s ease;
+            border: none;
+            background: none;
+        }
+
+        .btn_ev:hover {
+            color: #ffffff;
+            background-color: #0066FF;
+
+        }
+
+        .btn_ev svg {
+            width: 2em;
+            display: flex;
+            transition: all 0.6s ease;
+            padding-right: 10px;
+        }
+
+        .btn_ev:hover svg {
+            transform: translateX(5px);
+        }
+
+        .form {
+            position: fixed;
+            top: 38px;
+            left: 0px;
+            right: 0px;
+            bottom: 0px;
+            background-color: #ffffff55;
+            backdrop-filter: blur(3px);
+            width: 100%;
+            height: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            display: none;
+        }
+
+        .container_form {
+            display: flex;
+            background-color: #FFFFFF;
+            width: max-content;
+            height: 511px;
+            border-radius: 30px;
+            box-shadow: 0px 0px 10px 0px #212121;
+        }
+
+        #close {
+            position: absolute;
+            margin-left: 812px;
+            width: 30px;
+            height: 30px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border: none;
+            font-size: 30px;
+            border-radius: 50%;
+            background: none;
+            margin-top: 16px;
+            cursor: pointer;
+        }
+
+        #close:hover {
+            background-color: #87878789;
+        }
+
+        .img_form {
+            width: 350px;
+            height: 511px;
+            border-radius: 20px;
+        }
+
+        .p_img {
+            position: absolute;
+            top: 425px;
+            width: 258px;
+            margin-left: 23px;
+            font-size: 23px;
+            color: #878787;
+        }
+
+        .span_img {
+            font-size: 36px;
+            color: #fff;
+        }
+
+        .div_form {
+            display: grid;
+            justify-items: center;
+            width: 500px;
+            padding-bottom: 81px;
+        }
+
+        .div_form h1 {
+            display: grid;
+            justify-items: center;
+            align-content: center;
+            font-size: 25px;
+            padding: 42px;
+        }
+
+        .div_form input[type="text"] {
+            height: 37px;
+            width: 294px;
+            border-radius: 8px;
+            background-color: #e6e6e65d;
+            border: solid #B2B2B2 1px;
+            padding: 14px;
+        }
+
+        .div_check {
+            width: 294px;
+            display: flex;
+            align-items: center;
+        }
+
+        .div_check p {
+            padding-left: 10px;
+        }
+
+        .btn_r {
+            width: 294px;
+            height: 37px;
+            display: flex;
+            background-color: #212121;
+            color: #ffffff;
+            justify-content: center;
+            align-items: center;
+            border: solid 1px #fff;
+            border-radius: 10px;
+        }
+
+        .btn_r:hover {
+            cursor: pointer;
+        }
+
+        .btn_r svg {
+            width: 29px;
+            transition: all 0.6s ease;
+        }
+
+        .btn_r:hover svg {
+            transform: translateX(20px);
+        }
+
+        .form.show_form {
+            display: flex;
         }
